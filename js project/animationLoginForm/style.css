@@ -1,0 +1,232 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    user-select: none;
+    transition: all 0.3s linear;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.container {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.container #div{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.circle{
+    width: 320px;
+    height: 320px;
+    position: absolute;
+    overflow: hidden;
+    z-index: -1;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+.circle:nth-child(1) {
+    animation-delay: 0s;
+    border-radius: 105px 120px 100px 150px;
+    animation: rotating 2s linear infinite;
+}
+.circle:nth-child(2) {
+    animation-delay: 0s;
+    border-radius: 100px 150px 125px 120px;
+    animation: rotatingreverse 3s linear infinite;
+}
+.circle:nth-child(3) {
+    animation-delay: 0s;
+    border-radius: 135px 130px 115px 130px;
+    animation: rotating 3s linear infinite;
+}
+@keyframes rotating {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+@keyframes rotatingreverse {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(-360deg);
+    }
+}
+.logo {
+    font-size: 30px;
+    color: rgb(0, 255, 255);
+    background-color: rgba(185, 185, 185, 0.178);
+    border-radius: 5px;
+    padding: 3px 2px;  
+    margin: 15px 0 20px 0;
+    box-shadow: 0 0 5px rgb(0, 255, 255);
+    border: 1px solid rgb(0, 255, 255);
+}
+.iteam{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input[type="text"],[type="password"] {
+    width: 270px;
+    height: 35px;
+    border-radius: 5px;
+    padding: 0 10px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.795);
+    border: none;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+    background: transparent;
+    border: 1px solid rgba(0, 255, 255);
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 255, 255);
+    /* animation: shaking 0.3s ease-in-out ; */
+}
+.label{
+    height: 15px;
+    position: relative;
+    top: -27px;
+    left: 11px;
+    color: rgba(255, 255, 255, 0.733);
+    font-size: 14px;
+    transition: all 0.3s ease-in-out;
+    padding: 0 3px;
+    display: inline-block;
+}
+input:focus + .label,
+input:valid + .label {
+    top: -45px;
+    background-color: black;
+    font-size: 12px;
+}
+form{
+    width: 270px;
+
+}
+#checkbox {
+    width: 13px;
+    height: 13px;
+    margin: 0 4px;
+    cursor: pointer;
+    appearance: none;
+    border: 1px solid rgba(0, 255, 255, 0.589);
+    position: relative;
+    border-radius: 2px;
+    outline: none;
+}
+#checkbox:checked::after {
+    content: '✔';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -2px;
+    left: 1px;
+}
+.formDiv{
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    padding-right: 3px;
+}
+.formDiv div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#forget{
+    color: rgba(255, 255, 255, 0.712);
+}
+label[for="checkbox"]{
+    color: rgba(255, 255, 255, 0.719);
+    cursor: pointer;
+}
+button{
+    width: 270px;
+    height: 30px;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+    border: 1px solid rgb(0, 255, 213);
+    box-shadow: 0 0 5px rgba(0, 255, 255);
+    background-color: #0ff;
+    margin-top: 20px;
+}
+#advice {
+    color: rgba(255, 255, 255, 0.719);
+    font-size: 12px;
+    margin-top: 30px;
+    text-align: center;
+}
+#advice a {
+    color: rgb(0, 225, 255);
+    text-decoration: none;
+    font-weight: 600;
+}
+.logo.errorMes{
+    animation: shaking 0.3s ease-in-out ;
+}
+.input.error{
+    animation: shakingInput 0.3s ease-in-out ;
+}
+@keyframes shaking {
+    0% { 
+        transform: translateX(0) ; 
+    }
+    25% {
+        transform: translateX(6px);
+    }
+    50% { 
+        transform: translateX(-6px); 
+    }
+    75% {
+        transform: translateX(6px); 
+    }
+    100% { 
+        transform: translateX(0) ; 
+    }
+}
+@keyframes shakingInput {
+    0% { 
+        transform: translateX(0) rotate(0); 
+    }
+    25% {
+        transform: translateX(-1px) rotate(-2deg) ;
+    }
+    50% { 
+        transform: translateX(1px) rotate(2deg); 
+    }
+    75% {
+        transform: translateX(-1px) rotate(-2deg); 
+    }
+    100% { 
+        transform: translateX(0) rotate(0);
+    }
+}

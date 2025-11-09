@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ele{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border-width: 0 0 10px 0;
+    border-style: solid;
+    position: absolute;
+    display: flex;
+    align-items: end;
+    
+}
+.container div:nth-child(1){
+    border-color: rgb(0, 255, 0);
+    animation: rotation1 1.8s linear infinite;
+}
+.container div:nth-child(2){
+    border-color: rgb(0, 238, 255);
+    border-width: 0 0 0 10px;
+    animation: rotation2 1.8s linear infinite;
+    transform: rotate(70deg);
+    align-items: start;
+}
+.container div:nth-child(3){
+    border-color: rgb(188, 0, 255);
+    transform: rotate(-60deg);
+    animation: rotation3 1.8s linear infinite;
+}
+.ele::before{
+    content: "";
+    height: 12px;
+    width: 12px;
+    position: relative;
+    border-radius: 50%;
+    top: -67px;
+    left: -4px;
+}
+.container div:nth-child(1)::before{
+    background-color: #0f0;
+    box-shadow: 0 0 10px 5px #0f0;
+}
+.container div:nth-child(3)::before{
+    background-color: rgb(188, 0, 255);
+    box-shadow: 0 0 10px 5px rgb(188, 0, 255);
+}
+.container div:nth-child(2)::before{
+    background-color: rgb(0, 255, 255);
+    box-shadow: 0 0 10px 5px rgb(0, 255, 255);
+    left: 67px;
+    top: -4px;
+}
+@keyframes rotation1 {
+    0%{
+        transform: rotateX(70deg) rotateY(-35deg) rotateZ(0);
+    }
+    100%{
+        transform: rotateX(70deg) rotateY(-35deg) rotateZ(360deg);
+   }
+}
+@keyframes rotation2 {
+    0%{
+        transform: rotateX(-70deg) rotateY(-35deg) rotateZ(0);
+    }
+    100%{
+        transform: rotateX(-70deg) rotateY(-35deg) rotateZ(360deg);
+    }
+}
+@keyframes rotation3 {
+    0%{
+        transform: rotateX(0deg) rotateY(-75deg) rotateZ(0);
+    }
+    100%{
+        transform: rotateX(0deg) rotateY(-75deg) rotateZ(360deg);
+    }
+}

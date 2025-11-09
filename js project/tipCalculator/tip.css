@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html{
+    font-size: 1.5vw;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    overflow-y: hidden;
+}
+.container{
+    width: 650px;
+    height: auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.384);
+}
+input[type = "number"]::-webkit-inner-spin-button,
+input[type = "number"]::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+input{
+    width: 100%;
+    height: 35px;
+    font-size: 16px;
+    outline: none;
+    padding: 0 10px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.377);
+    border-radius: 3px;
+    border: none;
+}
+.heading{
+    font-size: 35px;
+    align-self: center;
+    font-weight: 600;
+    text-decoration: underline;
+}
+.margin-para{
+    margin: 35px 0 20px 0;
+    font-size: 16px;
+    transition: all 0.3s linear;
+}
+.input-div{
+    margin-bottom: 20px;
+}
+.input-div p{
+    margin-bottom: 5px;
+    color: rgba(0, 0, 0, 0.815);
+    font-size: 16px;
+}
+button{
+    height: 35px;
+    background-color: rgb(7, 165, 7);
+    cursor: pointer;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.568);
+    border-radius: 4px;
+    outline: none;
+}
+.amount{
+    font-size: 20px;
+    font-weight: 550
+}
+.footer-div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+.clear{
+    width: 80px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.363);
+    color: red;
+    font-weight: 550;
+    cursor: pointer;
+    font-size: 16px;
+}
+.totalValue{
+    font-size: 30px;
+    font-weight: 700;
+}
+.footer-div div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+/* class List for add dymanically */
+.errMessage{
+    box-shadow: 0 0 5px red;
+}
+.totalValue.errColor{
+    color: red;
+}
+@media screen and (max-width: 690px) {
+    .container{
+        width: 95%;
+    }
+}
+@media screen and (max-width: 580px) {
+    .margin-para{
+        font-size: 1.9rem;
+        margin: 15px 0 10px 0;
+    }
+    .container{
+        padding: 15px 10px;
+    }
+    .heading{
+        font-size: 4rem;
+    }
+    .clear{
+        width: 60px;
+        height: 30px;
+        font-size: 15px;
+    }
+    .amount{
+        font-size: 15px;
+    }
+    .totalValue{
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,53 @@
+@media screen and (max-width: 777px){
+    #heading{
+        margin-bottom: 20px;
+    }
+    #searchForm{
+        width: 92%;
+        /* display: none; */
+        justify-content: center;
+    }
+    nav{
+        padding: 2%;
+        flex-direction: column;
+    }
+}
+@media screen and (max-width: 450px){
+    #heading{
+        font-size: 7rem;
+        margin-bottom: 4.5% ;
+    }
+    #searchForm{
+        width: 95%;
+    }
+    .catagory ul{
+        font-size: 3rem;
+        gap: 1%;
+    }
+    .thumnail{
+        margin: 0;
+    }
+    #iteam-container{
+        bottom: 8px;
+    }
+    #searchForm button{
+        font-size: 15px;
+        padding: 1%;
+    }
+    #searchbar{
+        width: 92%;
+    }
+}
+@media screen and (min-width: 1000px) {
+    .thumImg{
+        height: 554px;
+    }
+    .thumnail{
+        width: 100%;
+    }
+}
+@media screen and (min-width: 1300px){
+    #iteam-container{
+        width: 1320px;
+    }
+}

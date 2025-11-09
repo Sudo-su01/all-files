@@ -1,0 +1,206 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+    transition: all 0.5s ease-in-out;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    /* background-color: rgb(0, 0, 0); */
+    background-color: rgb(236, 242, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.068);
+    border-radius: 15px;
+    box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.281);
+    padding: 35px 20px;
+}
+.top-bar button{
+    height: 45px;
+    width: 45px;
+    font-size: 30px;
+}
+.top-bar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.top-bar p{
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: rgb(100, 100, 100);
+}
+.arrow{
+    color: rgb(100, 100, 100);
+    font-size: 15px;
+}
+.logoBox{
+    width: 190px;
+    height: 160px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: -3px -3px 9px 2px rgb(255, 255, 255), 3px 3px 7px  rgba(0, 0, 0, 0.562);
+    overflow: hidden;
+}
+.logoBox img{
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.logoBox:active{
+    transform: scale(1.02);
+}
+.analyzer{
+    width: 100%;
+    background: transparent;
+    margin-top: 25px;
+}
+.time-info{
+    width: 100%;
+    height: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    padding: 0 3px;
+    letter-spacing: 1px;
+    color: rgb(100, 100, 100);
+}
+.ranger input[type="range"]{
+    width: 100%;
+    -webkit-appearance: none;
+    height: 6px;
+    border-radius: 5px;
+    background: rgb(250, 250, 250);
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+    cursor: pointer;
+    box-shadow: 0 0 9px -2px rgba(0, 0, 0, 0.623);
+}
+.ranger input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #00ffdd, #0000ff);
+    cursor: pointer;
+}
+.ranger input[type="range"]::-webkit-slider-thumb:active {
+    box-shadow: 0 0 5px 5px  rgba(0, 247, 255, 0.527);
+}
+.controls{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0 10px 0;
+    padding: 0 30px;
+}
+.controls button{
+    height: 60px;
+    width: 60px;
+    font-size: 20px;
+}
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: -3px -3px 5px 1.5px rgb(255, 255, 255), 3px 3px 7px  rgba(0, 0, 0, 0.650);
+    color: rgb(100, 100, 100);
+    outline: none;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+}
+button:active{
+    box-shadow: inset -1px -1px 4px 2px rgb(255, 255, 255), inset 1px 1px 4px  rgba(0, 0, 0, 0.671);
+}
+.smalFont{
+    font-size: 15px;
+}
+/* song play list section */
+.songIteams{
+    width: 330px;
+    height: 500px;
+    position: absolute;
+    border-radius: 15px;
+    padding: 15px;
+    background-color: rgb(226, 231, 238);
+    transform: translate(0, -240px) rotateX(57deg) scale(0);
+    clip-path: polygon(45% 0, 55% 0, 100% 100%, 0 100%);
+}
+section{
+    display: flex;
+}
+/* showing items */
+.remove{
+    animation: gally 0.5s ease-in-out forwards;
+}
+.active{
+    transform: translate(0, 0) rotateX(0deg) scale(1);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+}
+/* song iteam section */
+.topBar button{
+    height: 30px;
+    width: 30px;
+}
+h2{
+    font-size: 16px;
+    color: rgb(100, 100, 100);
+    text-align: center;
+    margin-bottom: 4px;
+}
+.songs{
+    height: 420px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    padding: 0 15px;
+    background-color: rgba(255, 255, 255, 0.068);
+}
+.song{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px 0;
+    cursor: pointer;
+}
+.song img{
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    box-shadow: -3px -2px 3px 1.5px rgb(255, 255, 255), 3px 3px 5px  rgba(0, 0, 0, 0.562);
+    margin-right: 10px;
+}
+.song p{
+    flex: 1;
+}
+.song i{
+    width: fit-content;
+    color: rgb(73, 69, 69);
+    font-size: 18px;
+    box-shadow: -3px -2px 4px 2px white, 3px 3px 5px rgba(0, 0, 0, 0.541);
+    border-radius: 50%;
+}
+.song i:active{
+    box-shadow: inset -3px -2px 4px 2px white, inset 3px 3px 5px rgba(0, 0, 0, 0.541), 0 0 8px 3px rgb(255, 255, 255);
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="animation.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div id="div">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <span class="logo"><i class="fa-solid fa-user"></i></span>
+            <form action="php">
+                <input type="text" id="textField" required class="input">
+                <label for="textField" class="label">Name:</label>
+                <input type="password" id="passwordFild" required class="input">
+                <label for="passwordFild" class="label">Password:</label>
+                <div class="formDiv">
+                    <div>
+                        <input type="checkbox" id="checkbox">
+                        <label for="checkbox">Remember me</label>
+                    </div>
+                    <a href="#" id="forget">forget password</a>
+                </div>
+                <button type="submit" id="btn">Login</button>
+                <p id="advice">Not a member?<a href="#" class="signUp">Signup now</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

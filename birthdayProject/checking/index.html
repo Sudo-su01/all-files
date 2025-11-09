@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Gift Maker</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      width: 80%;
+      max-width: 400px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Create a Birthday Surprise! 🎉</h1>
+  <input type="text" id="name" placeholder="Enter Name"><br>
+  <input type="text" id="photo" placeholder="Enter Photo URL"><br>
+  <button onclick="generateLink()">Generate Page</button>
+
+  <p id="linkBox" style="display:none;">
+    🎁 Copy this link: <br>
+    <input type="text" id="customLink" readonly style="width: 90%;"><br>
+    <button onclick="copyLink()">Copy Link</button>
+  </p>
+
+  <script>
+    function generateLink() {
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const photo = encodeURIComponent(document.getElementById('photo').value.trim());
+
+      if (!name || !photo) {
+        alert("Please enter both name and photo URL!");
+        return;
+      }
+
+      const link = `${window.location.origin}/birthday.html?name=${name}&photo=${photo}`;
+      document.getElementById('customLink').value = link;
+      document.getElementById('linkBox').style.display = 'block';
+    }
+
+    function copyLink() {
+      const copyText = document.getElementById('customLink');
+      copyText.select();
+      document.execCommand('copy');
+      alert("Link copied!");
+    }
+  </script>
+</body>
+</html>

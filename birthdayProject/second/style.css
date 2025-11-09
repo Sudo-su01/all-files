@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+}
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial;
+  overflow: hidden;
+  background: #000; /* solid black background */
+  -webkit-font-smoothing: antialiased;
+  cursor: default; /* normal cursor */
+}
+#canvas-wrap {
+  position: absolute; inset: 0; pointer-events: all;
+}

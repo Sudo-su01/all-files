@@ -1,0 +1,11 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 600px;
+    height: auto;
+    margin-left: 100px;
+    box-shadow: 0 0 5px black;
+}

@@ -1,0 +1,63 @@
+/* .columnsCon{
+    display: flex;
+    background: transparent;
+    position: absolute;
+    bottom: -50px;
+    left: 45%;
+}
+.columnsCon span{
+    width: 10px;
+    height: 450px;
+    background: linear-gradient(45deg, rgb(0, 255, 234), rgba(4, 198, 224, 0.322));
+    position: relative;
+    animation: riseUp 8s linear;
+}
+.columnsCon span:nth-child(1){
+    border-radius: 0 0 45% 45%;
+    transform: rotate(180deg) rotate(40deg);
+    bottom: -150px;
+    left: 100px;
+}
+.columnsCon span:nth-child(2){
+    border-radius: 0 0 45% 45%;
+    transform: rotate(180deg) rotate(-35deg);
+    left: -50px;
+    bottom: -100px;
+}
+.columnsCon span:nth-child(3){
+    border-radius: 0 0 45% 45%;
+    transform: rotate(180deg) rotate(15deg);
+    left: 60px;
+    bottom: -80px;
+}
+.columnsCon span:nth-child(4){
+    border-radius: 0 0 45% 45%;
+    transform: rotate(180deg) rotate(-20deg);
+    left: -60px;
+}
+.columnsCon span:nth-child(5){
+    border-radius: 0 0 45% 45%;
+    transform: rotate(180deg);
+}
+@keyframes riseUp {
+    0%{
+        height: 50px;
+    } 
+    100%{
+        height: 450px;
+    }
+}
+@keyframes shackingColumn {
+    0%{
+        transform: rotate(0);
+    }
+    25%{
+        transform: rotate(3deg);
+    }
+    75%{
+        transform: rotate(-3deg);
+    }
+    100%{
+        transform: rotate(0);
+    }
+} */

@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-y: hidden;
+}
+.first-sec{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(0, 118, 197);
+    animation: moveMent 1.5s linear infinite alternate-reverse;
+    position: absolute;
+    bottom: -100px;
+    display: grid;
+    place-content: center;
+}
+.div{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    position: relative;
+    animation: rise 1s linear infinite;
+}
+@keyframes moveMent{
+    0%{
+        transform: translateX(200px);
+    }
+    100%{
+        transform: translateX(-200px);
+    }
+}
+@keyframes rise{
+    0%{
+        bottom: 100px;
+    }
+    100%{
+        bottom: 3000px;
+    }
+}

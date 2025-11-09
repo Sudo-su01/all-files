@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+}
+.border{
+    height: 500px;
+    width: 570px;
+    border: 2px solid black;
+    padding: 30px 10px 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+}
+body {
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+input {
+    height: 40px;
+    width: 100% ;
+    border: 2px solid black;
+    margin: 5px 0 20px;
+    border-radius: 10px ;
+    padding-left: 10px;
+}
+.child{
+    height:50% ;
+    width: 100%;
+    display: flex ;
+    flex-direction: column ;
+    /* justify-content: space-between; */
+    align-items: start;
+}
+p{
+    font-size: 20px;
+}
+.advice-p{
+    font-size: 15px;
+    color: red;
+    position: relative;
+    bottom: 10px;
+}
+.circle{
+    height: 110px;
+    width: 110px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+main{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.white-div{
+    height: 55%;
+    width: 210px;
+    background-color: rgba(0, 0, 0, 0.164);
+    font-size: 15px;
+    border-radius: 15px;
+    padding: 15px ;
+    line-height: 30px
+}
+.white-div p{
+    font-size: 16px;
+}
+.through{
+    color: rgba(0, 0, 0, 0.329);
+    text-decoration: line-through;
+}
+button{
+    height: 40px;
+    width: 100%;
+    /* margin-bottom: 20px; */
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: black;
+    color: white ;
+    font-size: 20px
+}
+header{
+    margin-bottom: 25px;
+}
+@media screen and (max-width: 500px) {
+    .border{
+        flex-direction: column;
+        height: auto;
+        margin: 30px;
+        padding: 20px 20px 10px 20px;
+    }
+    main{
+        width: auto;
+    }
+    .white-div{
+        height: 245px;
+    }
+    .top-bot-m{
+        margin: 15px 0;
+    }
+}

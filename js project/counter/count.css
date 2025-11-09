@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html{
+    font-size: 3vw;
+}
+body{
+    width: 100%;
+    height: 80vh;
+    text-align: center;
+}
+#paragraph{
+    font-size: 100px;
+    margin-top: 120px;
+}
+#countNum{
+    font-size: 100px;
+    margin-top: 70px;
+    text-shadow: 4px 4px 7px rgba(0, 0, 0, 0.692);
+}
+#buttonDiv{
+    width: 100%;
+    margin-top: 65px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+#buttonDiv button{
+    width: 140px;
+    height: 35px;
+    font-size: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: transparent;
+    box-shadow: 2px 2px 5px black;
+    border: none;
+    outline: none;
+}
+/* classlist */
+.countNum.red{
+    color: rgba(219, 35, 35, 0.74);
+}
+.countNum.green{
+    color: rgb(0, 196, 0);
+}
+/* responsiveness */
+@media screen and (max-width: 550px) {
+    #buttonDiv{
+        width: 95%;
+        margin: 4rem 2.5%;
+        gap: 25px;
+    }
+    #paragraph{
+        font-size: 6rem;
+    }
+    #buttonDiv button{
+        font-size: 1.3rem;
+    }
+}

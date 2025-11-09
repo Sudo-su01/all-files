@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday!</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      padding: 50px;
+    }
+    img {
+      border-radius: 20px;
+      max-width: 300px;
+      margin: 20px 0;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .balloons {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎂 Happy Birthday <span id="personName"></span>! 🎉</h1>
+  <img id="personPhoto" src="" alt="Birthday Photo" class="balloons">
+  <p>Wishing you a day filled with love and joy! 💖</p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name");
+    const photo = params.get("photo");
+
+    if (name && photo) {
+      document.getElementById("personName").textContent = decodeURIComponent(name);
+      document.getElementById("personPhoto").src = decodeURIComponent(photo);
+    } else {
+      document.body.innerHTML = "<h2>Invalid or missing data!</h2>";
+    }
+  </script>
+</body>
+</html>
